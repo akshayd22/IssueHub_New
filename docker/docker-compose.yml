@@ -1,0 +1,33 @@
+version: "3.9"
+
+services:
+  backend:
+    build:
+      context: ..
+      dockerfile: backend/Dockerfile
+    env_file:
+      - ../.env
+    depends_on:
+      - postgres
+    ports:
+      - "8000:8000"
+    networks:
+      - issuehub_net
+
+  postgres:
+    image: postgres:15
+    env_file:
+      - ./postgres.env
+    volumes:
+      - issuehub_pgdata:/var/lib/postgresql/data
+    ports:
+      - "5432:5432"
+    networks:
+      - issuehub_net
+
+volumes:
+  issuehub_pgdata:
+
+networks:
+  issuehub_net:
+    driver: bridge

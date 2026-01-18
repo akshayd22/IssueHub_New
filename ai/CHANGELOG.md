@@ -1,0 +1,23 @@
+Changelog
+---------
+- 2026-01-15: Completed Step 0.1 by adding environment setup guidance (`ai/ENV_SETUP.md`) and initializing control and tracking files.
+- 2026-01-15: Added root governance docs (`PROJECT_GOAL.md`, `ARCHITECTURE.md`, `CURRENT_TASK.md`) and AI control files (`ai/AI_RULES.md`, `ai/PROJECT_GOAL.md`, `ai/ARCHITECTURE.md`, `ai/MODULE_PLAN.md`, `ai/CURRENT_TASK.md`); marked Step 0.2 complete.
+- 2026-01-15: Delivered Stage 1 backend scaffolding (FastAPI app shell with health endpoint, Pydantic settings, SQLAlchemy session wiring, Alembic config, initial requirements).
+- 2026-01-15: Completed Step 0.3 by creating empty scaffold folders (`backend/`, `frontend/`, `docker/`, `ai/HISTORY/`).
+- 2026-01-15: Completed Stage 1A infrastructure baseline (env setup docs, Dockerfile, docker-compose, env files, .gitignore).
+- 2026-01-15: Completed Stage 2 auth foundation (user model, schemas, hashing, JWT utilities, auth routes, `/api/me`).
+- 2026-01-15: Added Stage 2 auth tests (signup, login, /api/me, password hashing) with pytest fixtures.
+- 2026-01-18: Began Stage 3 scope for projects/issues/comments, frontend UI, and documentation.
+- 2026-01-18: Implemented projects/issues/comments backend with roles, filters, and migrations.
+- 2026-01-18: Added backend tests for projects, issues, and comments.
+- 2026-01-18: Built responsive React + Tailwind UI and added README.
+- 2026-01-18: UI change request received but blocked by phase gating; documentation-only phase remains active.
+- 2026-01-18: Moved to Stage 4 UI/UX polish; refreshed frontend design system and fixed Tailwind import.
+- 2026-01-18: Implemented dark SaaS UI, global nav with menus, and create modals.
+- 2026-01-18: Added toast notifications, spinners, and API network error handling.
+- 2026-01-18: Added Vite API proxy and defaulted frontend API base to same-origin.
+- 2026-01-18: Improved API error parsing and tightened project form validation.
+- 2026-01-18: Added local startup schema creation and safer project create error handling.
+- 2026-01-18: Added local DB fallback to SQLite when Postgres is unreachable.
+- 2026-01-18: Ensured project create initializes schema in local and returns DB error details.
+- 2026-01-18: Fixed enum bindings to use lowercase DB values for Postgres.

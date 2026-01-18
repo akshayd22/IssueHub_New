@@ -1,0 +1,23 @@
+Task Checklist
+--------------
+- [x] Step 0.1 — Added virtual environment, dependency isolation, and .gitignore guidance (`ai/ENV_SETUP.md`).
+- [x] Step 0.2 — Created AI control files and root governance docs (`ai/AI_RULES.md`, `ai/PROJECT_GOAL.md`, `ai/ARCHITECTURE.md`, `ai/MODULE_PLAN.md`, `ai/CURRENT_TASK.md`, plus root `PROJECT_GOAL.md`, `ARCHITECTURE.md`, `CURRENT_TASK.md`).
+- [x] Step 0.3 — Create required empty folders (backend/, frontend/, docker/, ai/HISTORY/).
+- [x] Stage 1 — Backend scaffolding (FastAPI shell, config, DB session, Alembic init, health endpoint, requirements).
+- [x] Stage 1A — Infrastructure baseline (env docs, Dockerfile, compose, env files, .gitignore).
+- [x] Stage 2 — Auth & identity foundation (user model, schemas, hashing, JWT, auth routes, /api/me).
+- [x] Stage 2 Tests — Auth & identity test coverage (signup, login, /api/me, password hashing).
+- [x] Stage 3 — Projects, membership roles, issues, comments (backend).
+- [x] Stage 3 Tests — Projects/issues/comments/roles coverage.
+- [x] Stage 3 Frontend — React + Tailwind responsive UI.
+- [x] Stage 3 Docs — README setup/run/test/architecture notes.
+- [x] Await approval to reopen UI work beyond documentation-only phase.
+- [x] Stage 4 — UI/UX polish and visual consistency pass.
+- [x] Stage 4 — Dark enterprise UI with global nav and modals.
+- [x] Stage 4 — Toast feedback and loading spinners.
+- [x] Stage 4 — Vite proxy for local API connectivity.
+- [x] Stage 4 — Better API error messages and validation.
+- [x] Stage 4 — Startup schema creation and project create guardrails.
+- [x] Stage 4 — Local DB fallback when Postgres unavailable.
+- [x] Stage 4 — Local schema ensure + DB error details for project create.
+- [x] Stage 4 — Enum value binding fix for Postgres.
